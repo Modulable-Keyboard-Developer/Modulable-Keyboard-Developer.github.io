@@ -144,25 +144,10 @@ Lipoバッテリーの使用・充電・保管・取り扱いにおいて発生�
 
 # 購入について
 
-頒布に関するご案内は、Discordのサポートサーバーにて行なっています。
-
-購入を希望される方は、以下のアンケートにご回答いただき、回答後に表示されるリンクよりDiscordのサポートサーバーへご参加ください。
-
-<aside>
-
-https://docs.google.com/forms/d/e/1FAIpQLSfnKiYQV-uX9vSbJ8JRe0ehNIJCu-9HIQmxHeYcHTToJGAMlA/viewform
-
-</aside>
+このページからの購入申し込みは受け付けていません。
 
 # お問合せ
 
-ご不明な点や感想などございましたら、下記のDM（X）、Discordのサポートサーバーまでお気軽にお問い合わせください。
+MeKaBuの組み立てや使い方のご相談は、[XのDM（@teporz）](https://x.com/teporz)へ。ビルドガイドは引き続きご覧いただけます。
 
-<aside>
-
-DM：[@teporz](https://x.com/teporz)
-
-</aside>
-
-なお、お問い合わせ内容によっては、お時間をいただく場合がございます。
-あらかじめご了承ください。
+お問い合わせの内容によっては、返信にお時間をいただく場合があります。
